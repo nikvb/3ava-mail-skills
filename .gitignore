@@ -1,0 +1,5 @@
+# Local credential overrides
+*.local
+.env
+.env.*
+*.bak
